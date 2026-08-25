@@ -1,0 +1,37 @@
+## Build output
+x64/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.aps
+*.fcachemap
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.ipch
+*.pch
+*.tlog
+*.lastbuildstate
+*.recipe
+*.obj
+*.ilk
+*.idb
+*.pdb
+*.exe
+
+## OS files
+Thumbs.db
+desktop.ini
+.DS_Store

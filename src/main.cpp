@@ -113,20 +113,20 @@ int main() {
 	RenderWindow window(VideoMode(WinWidth, WinHeight), "Racing");
 	window.setFramerateLimit(60);
 	Texture bg;
-	bg.loadFromFile("cloud.png");
+	bg.loadFromFile("assets/images/cloud.png");
 	Sprite s(bg, IntRect(0, 0, WinWidth, WinHeight / 2));
 
 	Texture item;
-	item.loadFromFile("item.png");
+	item.loadFromFile("assets/images/item.png");
 	Sprite sitem(item);
 
 	SoundBuffer buff[5];
 	Sound sound, bgm;
-	buff[0].loadFromFile("get.mp3");
-	buff[1].loadFromFile("jump.mp3");
-	buff[2].loadFromFile("falldown.mp3");
-	buff[3].loadFromFile("tianfuyue.mp3");
-	buff[4].loadFromFile("liumaishenjian.mp3");
+	buff[0].loadFromFile("assets/sounds/get.mp3");
+	buff[1].loadFromFile("assets/sounds/jump.mp3");
+	buff[2].loadFromFile("assets/sounds/falldown.mp3");
+	buff[3].loadFromFile("assets/sounds/tianfuyue.mp3");
+	buff[4].loadFromFile("assets/sounds/liumaishenjian.mp3");
 
 	bgm.setBuffer(buff[3]);
 	bgm.setLoop(true);
